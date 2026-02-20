@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа №8 — Список пользователей</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Управление списком пользователей</h1>
+        
+        <div class="form-container">
+            <input type="text" id="nameInput" placeholder="Введите имя" required>
+            <input type="number" id="ageInput" placeholder="Возраст" min="1" required>
+            <input type="text" id="cityInput" placeholder="Город проживания" required>
+            <button id="addBtn">Добавить в список</button>
+        </div>
+
+        <div class="list-header">Текущие пользователи:</div>
+        <ul id="userList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
